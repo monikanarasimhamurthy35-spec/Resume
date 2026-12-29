@@ -1,110 +1,164 @@
 
-/* Compact One-Page A4 Resume */
+/* Welcome Page */
+
+.welcome-page {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.welcome-content {
+    max-width: 700px;
+}
+
+.welcome-label {
+    color: #244a68;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-content h1 {
+    font-size: 48px;
+    color: #244a68;
+    margin-bottom: 10px;
+}
+
+.welcome-content h2 {
+    font-size: 22px;
+}
+
+.welcome-content p {
+    color: #56616c;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 4px;
+    background: #244a68;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* A4 Resume Paper */
+
+.resume-paper {
+    width: 210mm;
+    height: 297mm;
+    padding: 13mm 15mm;
+    margin: 30px auto;
+    background: white;
+    border: 1px solid #dce1e6;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+    overflow: hidden;
+}
+
+.resume-heading {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #244a68;
+}
+
+.resume-heading h1 {
+    font-size: 25px;
+    color: #244a68;
+    margin-bottom: 4px;
+}
+
+.resume-heading h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.resume-heading p {
+    font-size: 10px;
+    margin-bottom: 3px;
+}
+
+.resume-section {
+    margin-top: 13px;
+}
+
+.resume-section h2 {
+    color: #244a68;
+    font-size: 13px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #dce1e6;
+    padding-bottom: 4px;
+    margin-bottom: 6px;
+}
+
+.resume-section h3 {
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.resume-section p {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.download-area {
+    text-align: center;
+    margin: 20px;
+}
+
+/* Print exactly one A4 page */
 
 @media print {
 
     @page {
         size: A4 portrait;
-        margin: 7mm;
-    }
-
-    * {
-        box-sizing: border-box;
+        margin: 0;
     }
 
     html, body {
+        width: 210mm;
+        height: 297mm;
         margin: 0 !important;
         padding: 0 !important;
-        width: 100%;
-        background: white !important;
-        color: #17212b !important;
-        font-family: Arial, sans-serif;
-        font-size: 7.5pt !important;
-        line-height: 1.2 !important;
+        background: white;
     }
 
     .site-header,
-    .site-footer,
-    .hero-buttons,
-    .menu-toggle {
+    .download-area,
+    .site-footer {
         display: none !important;
     }
 
-    main {
-        width: 100% !important;
-        max-width: none !important;
-        margin: 0 !important;
-        padding: 0 !important;
-
-        display: grid !important;
-        grid-template-columns: 1fr 1fr;
-        column-gap: 12px;
-        row-gap: 0;
-        align-content: start;
+    .resume-paper {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        padding: 13mm 15mm;
+        border: none;
+        box-shadow: none;
+        overflow: hidden;
+        break-after: avoid;
+        page-break-after: avoid;
     }
+}
 
-    .hero {
-        grid-column: 1 / -1;
-        padding: 5px 0 10px !important;
-        background: white !important;
-        text-align: left !important;
-    }
+/* Mobile view */
 
-    .hero h1 {
-        font-size: 20pt !important;
-        margin-bottom: 3px !important;
-    }
+@media screen and (max-width: 750px) {
 
-    .hero h3 {
-        font-size: 10pt !important;
-        margin-bottom: 3px !important;
-    }
-
-    .hero p {
-        margin-bottom: 3px !important;
-    }
-
-    .section {
+    .resume-paper {
         width: 100%;
-        max-width: none;
-        margin: 0 !important;
-        padding: 7px 0 !important;
-        border-bottom: 1px solid #ddd;
-        break-inside: avoid;
-        page-break-inside: avoid;
+        height: auto;
+        min-height: 297mm;
+        margin: 15px auto;
+        padding: 25px 20px;
     }
 
-    .section h2 {
-        font-size: 9pt !important;
-        margin-bottom: 4px !important;
-        padding-bottom: 2px !important;
-        color: #244a68 !important;
-    }
-
-    .section p {
-        margin-bottom: 3px !important;
-    }
-
-    .section ul {
-        margin: 2px 0 !important;
-        padding-left: 15px !important;
-    }
-
-    .section li {
-        margin-bottom: 2px !important;
-    }
-
-    .resume-item {
-        padding: 2px 0 !important;
-    }
-
-    .resume-item h3 {
-        font-size: 8pt !important;
-        margin-bottom: 2px !important;
-    }
-
-    a {
-        color: #17212b !important;
-        text-decoration: none !important;
+    .welcome-content h1 {
+        font-size: 35px;
     }
 }
