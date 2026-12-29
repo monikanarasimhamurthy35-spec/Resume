@@ -6,9 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Resume | Monika N</title>
+    <title>My Resume</title>
 
-    <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,7 +17,7 @@
     <header class="site-header">
         <nav class="navbar">
 
-            <a href="index.html" class="logo">Monika N</a>
+            <a href="#home" class="logo">My Resume</a>
 
             <button class="menu-toggle"
                     aria-label="Toggle navigation"
@@ -27,128 +26,123 @@
             </button>
 
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="resume.html" class="active">Resume</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
         </nav>
     </header>
 
+    <main>
 
-    <!-- Main Resume -->
-    <main class="resume-container">
+        <!-- Home -->
+        <section id="home" class="hero">
 
-        <!-- Resume Header -->
-        <section class="resume-header">
+            <div class="hero-content">
 
-            <h1 data-profile="name">Monika N</h1>
+                <h1>Monika N</h1>
 
-            <p data-profile="title">
-                Computer Science Engineering Student
-            </p>
+                <h3>Computer Science Engineering Student</h3>
 
-            <div class="contact-info">
+                <p>
+                    Motivated engineering student interested in
+                    programming, software development and learning
+                    new technologies.
+                </p>
 
-                <span data-profile="location">
-                    Karnataka, India
-                </span>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Contact Me</a>
 
-                <span data-profile-contact="email">
-                    <a data-profile-link="email" href="#">Email</a>
-                </span>
-
-                <span data-profile-contact="phone">
-                    <a data-profile-link="phone" href="#">Phone</a>
-                </span>
-
-                <span data-profile-contact="linkedin">
-                    <a data-profile-link="linkedin" href="#">LinkedIn</a>
-                </span>
-
-                <span data-profile-contact="github">
-                    <a data-profile-link="github" href="#">GitHub</a>
-                </span>
+                    <button id="download-resume" class="btn">
+                        Download Resume PDF
+                    </button>
+                </div>
 
             </div>
 
         </section>
 
-
         <!-- Professional Summary -->
-        <section class="resume-section">
+        <section id="summary" class="section">
 
             <h2>Professional Summary</h2>
 
             <p>
-                Motivated Computer Science and Engineering student
-                with an interest in Java programming, software
-                development and web technologies. Eager to apply
-                technical knowledge, improve practical skills and
-                learn new technologies through real-world projects.
+                I am a motivated Computer Science Engineering student
+                with an interest in software development and
+                programming. I enjoy learning new technologies,
+                solving problems and developing practical projects.
             </p>
 
         </section>
 
-
         <!-- Career Objective -->
-        <section class="resume-section">
+        <section class="section">
 
             <h2>Career Objective</h2>
 
-            <p data-profile="careerObjective"></p>
+            <p>
+                To obtain an opportunity where I can apply my
+                technical knowledge, improve my programming skills
+                and contribute to organizational growth while
+                developing my professional career.
+            </p>
 
         </section>
 
-
         <!-- Education -->
-        <section class="resume-section">
+        <section id="education" class="section">
 
             <h2>Education</h2>
 
             <div class="resume-item">
 
-                <h3 data-profile="degree">
-                    B.E. Computer Science and Engineering
-                </h3>
+                <h3>B.E. Computer Science and Engineering</h3>
 
-                <p data-profile="college"></p>
+                <p>PES intitute of technology and management,sagar road</p>
 
-                <p data-profile-university></p>
+                <p>VTU/p>
 
-                <p>
-                    <strong>Graduation Year:</strong>
-                    <span data-profile="graduationYear"></span>
-                </p>
+                <p>Graduation Year: 2028</p>
 
-                <p data-profile-performance></p>
+                <p>CGPA: 8.5</p>
+
+            </div>
+
+            <div class="resume-item">
+
+                <h3>Pre-University Course</h3>
+
+                <p>BGS Science PU college ,Shivamogga</p>
+
+                <p>Year of Completion: 2024</p>
+
+                <p>Percentage:90%</p>
 
             </div>
 
         </section>
 
-
         <!-- Technical Skills -->
-        <section class="resume-section">
+        <section id="skills" class="section">
 
             <h2>Technical Skills</h2>
 
             <ul>
-                <li>Java Programming</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>MySQL</li>
+                <li>Programming Languages: Java, Python</li>
+                <li>Web Technologies: HTML, CSS, JavaScript</li>
+                <li>Database: MySQL</li>
+                <li>Tools: VS Code, Git, GitHub</li>
             </ul>
 
         </section>
 
-
         <!-- Soft Skills -->
-        <section class="resume-section">
+        <section class="section">
 
             <h2>Soft Skills</h2>
 
@@ -157,152 +151,118 @@
                 <li>Teamwork</li>
                 <li>Problem Solving</li>
                 <li>Time Management</li>
-                <li>Willingness to Learn</li>
+                <li>Adaptability</li>
             </ul>
 
         </section>
 
-
-        <!-- Academic Projects -->
-        <section class="resume-section">
+        <!-- Projects -->
+        <section id="projects" class="section">
 
             <h2>Academic Projects</h2>
 
             <div class="resume-item">
 
-                <h3>Gig Finder for Indie Artists</h3>
+                <h3>Gig finder for indie artist</h3>
 
                 <p>
-                    <strong>Role:</strong>
-                    <span data-profile-project-role></span>
+                    <strong>Description:</strong>
+                    Developing a web-based platform that connects independent artists with event organizers and venues. The platform aims to simplify gig discovery, artist registration, gig applications, and application tracking.
                 </p>
 
-                <p data-profile="projectDescription"></p>
+                <p>
+                    <strong>Role:</strong> Student Developer
+                </p>
 
                 <p>
                     <strong>Technologies:</strong>
-                    <span data-profile-project-technologies></span>
+                    HTML, CSS, JavaScript, Java
                 </p>
 
             </div>
 
         </section>
 
-
         <!-- Achievements -->
-        <section class="resume-section">
+        <section class="section">
 
             <h2>Achievements and Activities</h2>
 
-            <p data-profile="achievements"></p>
+            <ul>
+                <li>Participated in technical workshops.</li>
+                <li>Completed academic activities and assignments.</li>
+                <li>Participated in college events.</li>
+            </ul>
 
         </section>
 
-
         <!-- Areas of Interest -->
-        <section class="resume-section">
+        <section class="section">
 
             <h2>Areas of Interest</h2>
 
-            <p data-profile="areasOfInterest"></p>
+            <ul>
+                <li>Software Development</li>
+                <li>Web Development</li>
+                <li>Programming</li>
+                <li>Database Management</li>
+            </ul>
 
         </section>
 
-
         <!-- Personal Details -->
-        <section class="resume-section">
+        <section class="section">
 
             <h2>Personal Details</h2>
 
-            <p>
-                <strong>Name:</strong>
-                <span data-profile="name"></span>
-            </p>
+            <p><strong>Name:</strong> Monika N</p>
 
-            <p>
-                <strong>Degree:</strong>
-                <span data-profile="degree"></span>
-            </p>
+            <p><strong>Languages Known:</strong> Kannada, English</p>
 
-            <p>
-                <strong>Graduation Year:</strong>
-                <span data-profile="graduationYear"></span>
-            </p>
-
-            <p>
-                <strong>Languages Known:</strong>
-                <span data-profile="languages"></span>
-            </p>
+            <p><strong>Location:</strong> Shivamogga, India</p>
 
         </section>
 
-
-        <!-- Contact Details -->
-        <section class="resume-section">
+        <!-- Contact -->
+        <section id="contact" class="section">
 
             <h2>Contact Details</h2>
 
-            <p data-profile-contact="email">
+            <p>
                 <strong>Email:</strong>
-                <a data-profile-link="email" href="#">Email</a>
-            </p>
-
-            <p data-profile-contact="phone">
-                <strong>Phone:</strong>
-                <a data-profile-link="phone" href="#">Phone</a>
+                <a href="mailto:yourmail@example.com">
+                    monikanarasimhamurthy35@gmail.com
+                </a>
             </p>
 
             <p>
-                <strong>Location:</strong>
-                <span data-profile="location"></span>
+                <strong>Phone:</strong> 8722121899
             </p>
 
-            <p data-profile-contact="linkedin">
+            <p>
                 <strong>LinkedIn:</strong>
-                <a data-profile-link="linkedin" href="#">LinkedIn Profile</a>
+                <a href="https://www.linkedin.com/" target="_blank">
+                   https://www.linkedin.com/in/monika-n/
+                </a>
             </p>
 
-            <p data-profile-contact="github">
-                <strong>GitHub:</strong>
-                <a data-profile-link="github" href="#">GitHub Profile</a>
-            </p>
-
-        </section>
-
-
-        <!-- Download Resume -->
-        <section class="resume-download">
-
-            <button type="button" id="download-resume">
-                Download Resume as PDF
-            </button>
+            
 
         </section>
 
     </main>
 
-
     <!-- Footer -->
     <footer class="site-footer">
 
         <p>
-            &copy; 2026
-            <span data-profile="name">Monika N</span>.
-            All Rights Reserved.
+            &copy; 2026 Your Name. All Rights Reserved.
         </p>
 
     </footer>
 
-
-    <!-- JavaScript Files -->
-
-    <!-- jQuery Library -->
+    <!-- JavaScript -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-    <!-- Profile Information -->
-    <script src="profile.js"></script>
-
-    <!-- Main JavaScript Functionality -->
     <script src="app.js"></script>
 
 </body>
