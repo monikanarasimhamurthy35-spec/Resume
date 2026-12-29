@@ -1,6 +1,48 @@
 
-/* Welcome Page */
+/* Google Font - Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    color: #17212b;
+    background-color: #f4f7fa;
+    line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+    background-color: #244a68;
+    padding: 15px 40px;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Welcome Page */
 .welcome-page {
     min-height: 85vh;
     display: flex;
@@ -16,38 +58,51 @@
 
 .welcome-label {
     color: #244a68;
-    font-weight: bold;
+    font-weight: 600;
     letter-spacing: 2px;
+    margin-bottom: 15px;
 }
 
 .welcome-content h1 {
     font-size: 48px;
+    font-weight: 700;
     color: #244a68;
     margin-bottom: 10px;
+    letter-spacing: -0.5px;
 }
 
 .welcome-content h2 {
     font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 15px;
 }
 
 .welcome-content p {
     color: #56616c;
+    font-size: 15px;
     margin-bottom: 25px;
 }
 
+/* Button */
 .btn {
     display: inline-block;
     padding: 12px 22px;
     border: none;
-    border-radius: 4px;
+    border-radius: 5px;
     background: #244a68;
     color: white;
-    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-decoration: none;
     cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #16334b;
 }
 
 /* A4 Resume Paper */
-
 .resume-paper {
     width: 210mm;
     height: 297mm;
@@ -55,10 +110,12 @@
     margin: 30px auto;
     background: white;
     border: 1px solid #dce1e6;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
     overflow: hidden;
+    font-family: 'Poppins', sans-serif;
 }
 
+/* Resume Heading */
 .resume-heading {
     text-align: center;
     padding-bottom: 10px;
@@ -67,20 +124,24 @@
 
 .resume-heading h1 {
     font-size: 25px;
+    font-weight: 700;
     color: #244a68;
     margin-bottom: 4px;
 }
 
 .resume-heading h3 {
     font-size: 14px;
+    font-weight: 500;
     margin-bottom: 5px;
 }
 
 .resume-heading p {
     font-size: 10px;
+    font-weight: 400;
     margin-bottom: 3px;
 }
 
+/* Resume Sections */
 .resume-section {
     margin-top: 13px;
 }
@@ -88,6 +149,7 @@
 .resume-section h2 {
     color: #244a68;
     font-size: 13px;
+    font-weight: 600;
     text-transform: uppercase;
     border-bottom: 1px solid #dce1e6;
     padding-bottom: 4px;
@@ -96,22 +158,44 @@
 
 .resume-section h3 {
     font-size: 11px;
+    font-weight: 600;
     margin-bottom: 3px;
 }
 
 .resume-section p {
     font-size: 10px;
+    font-weight: 400;
     line-height: 1.4;
     margin-bottom: 4px;
 }
 
+.resume-section ul {
+    padding-left: 18px;
+    margin-bottom: 5px;
+}
+
+.resume-section li {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 2px;
+}
+
+/* Download Resume Button */
 .download-area {
     text-align: center;
     margin: 20px;
 }
 
-/* Print exactly one A4 page */
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #244a68;
+    color: white;
+    font-size: 12px;
+}
 
+/* Print Exactly One A4 Page */
 @media print {
 
     @page {
@@ -119,7 +203,8 @@
         margin: 0;
     }
 
-    html, body {
+    html,
+    body {
         width: 210mm;
         height: 297mm;
         margin: 0 !important;
@@ -146,9 +231,17 @@
     }
 }
 
-/* Mobile view */
-
+/* Mobile Responsive Design */
 @media screen and (max-width: 750px) {
+
+    .site-header {
+        padding: 15px 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
 
     .resume-paper {
         width: 100%;
@@ -160,5 +253,13 @@
 
     .welcome-content h1 {
         font-size: 35px;
+    }
+
+    .welcome-content h2 {
+        font-size: 18px;
+    }
+
+    .resume-heading h1 {
+        font-size: 22px;
     }
 }
